@@ -1,0 +1,62 @@
+[
+  {
+    "id": "a91f43fd-1357-40d5-972b-26c1d3f24066",
+    "name": "asj",
+    "phone": "1234567890",
+    "password": "$2a$10$vzNFTBT1wo997SIo1km.fuJlQEkHBvZeq9GbSuKpi2VMfOh8PqkHy",
+    "licenseNumber": "sdf1234567",
+    "vehicleType": "Bike",
+    "totalDeliveries": 0,
+    "totalEarnings": 0,
+    "todayDeliveries": 0,
+    "todayEarnings": 0,
+    "rating": "4.8",
+    "status": "offline",
+    "createdAt": "2026-04-08T21:48:55.356Z"
+  },
+  {
+    "id": "3e91b1e5-3a00-4c9b-8ef7-f3445512d019",
+    "name": "yash",
+    "phone": "1234512345",
+    "password": "$2a$10$krMmPeYvu7oVXcNpVFfB/ewHGkO8csd6tCBOdH34Xr3Z0XTyno7KW",
+    "licenseNumber": "ka453637",
+    "vehicleType": "Scooter",
+    "totalDeliveries": 2,
+    "totalEarnings": 96,
+    "todayDeliveries": 2,
+    "todayEarnings": 96,
+    "rating": "4.8",
+    "status": "offline",
+    "createdAt": "2026-04-08T22:20:48.641Z"
+  },
+  {
+    "id": "802a9a50-ca0c-4ee1-8f34-c052547e5a1a",
+    "name": "abd",
+    "phone": "6789067890",
+    "password": "$2a$10$i9AiTUxCKhHNSYyGM4x8i.3wUWUZ3KJijq411Mvgtv0VT6CtunKgO",
+    "licenseNumber": "jss676s57s",
+    "vehicleType": "Bike",
+    "totalDeliveries": 1,
+    "totalEarnings": 32,
+    "todayDeliveries": 1,
+    "todayEarnings": 32,
+    "rating": "4.8",
+    "status": "offline",
+    "createdAt": "2026-04-08T23:26:05.488Z"
+  },
+  {
+    "id": "b19deffe-b295-4806-8cb7-4c3812d9c8bb",
+    "name": "pant",
+    "phone": "1357924680",
+    "password": "$2a$10$qqMWFvdRCd6RiXmxg7EMKuOZ/.vCopUi5y9l.fOIqos/B3L3S6Kle",
+    "licenseNumber": "hg56786545",
+    "vehicleType": "Scooter",
+    "totalDeliveries": 4,
+    "totalEarnings": 591,
+    "todayDeliveries": 4,
+    "todayEarnings": 591,
+    "rating": "4.8",
+    "status": "offline",
+    "createdAt": "2026-04-09T01:09:51.403Z"
+  }
+]

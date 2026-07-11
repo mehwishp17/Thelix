@@ -1,0 +1,23 @@
+[
+  {
+    "code": "THELIX50",
+    "type": "flat",
+    "value": 50,
+    "minOrder": 199,
+    "description": "₹50 off on orders above ₹199"
+  },
+  {
+    "code": "FIRST20",
+    "type": "percent",
+    "value": 20,
+    "minOrder": 0,
+    "description": "20% off on your first order"
+  },
+  {
+    "code": "STREETFREE",
+    "type": "delivery",
+    "value": 0,
+    "minOrder": 0,
+    "description": "Free delivery on this order"
+  }
+]

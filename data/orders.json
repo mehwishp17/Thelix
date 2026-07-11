@@ -1,0 +1,883 @@
+[
+  {
+    "id": "9100dcaa-e7dd-4113-a0d9-ad1c39972683",
+    "orderId": 37232,
+    "customerId": "2b6f9516-352b-434e-acb4-590144126946",
+    "customerName": "Thouheed",
+    "customerPhone": "0987654321",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+    "stallName": "kabab",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "Masala Chai",
+        "price": 15,
+        "qty": 1,
+        "stallId": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+        "isVeg": true
+      },
+      {
+        "item": "Samosa",
+        "price": 25,
+        "qty": 1,
+        "stallId": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+        "isVeg": true
+      },
+      {
+        "item": "Chicken Sandwich",
+        "price": 80,
+        "qty": 1,
+        "stallId": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+        "isVeg": false
+      }
+    ],
+    "subtotal": 120,
+    "deliveryFee": 25,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 150,
+    "paymentMethod": "upi",
+    "paymentId": "demo_pay_1775685514959",
+    "couponCode": null,
+    "status": "placed",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-08T21:58:34.971Z"
+      }
+    ],
+    "createdAt": "2026-04-08T21:58:34.971Z"
+  },
+  {
+    "id": "18d02267-b02e-498f-bd00-1450400f779f",
+    "orderId": 74272,
+    "customerId": "76172f56-9d6b-4b35-b1ee-31485536cf8a",
+    "customerName": "kohli",
+    "customerPhone": "6789012345",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "stallName": "kfc",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "Masala Chai",
+        "price": 15,
+        "qty": 1,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": true
+      },
+      {
+        "item": "kabab",
+        "price": 120,
+        "qty": 2,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": false
+      },
+      {
+        "item": "Samosa",
+        "price": 25,
+        "qty": 1,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": true
+      }
+    ],
+    "subtotal": 280,
+    "deliveryFee": 0,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 285,
+    "paymentMethod": "upi",
+    "paymentId": "demo_pay_1775686762147",
+    "couponCode": null,
+    "status": "delivered",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-08T22:19:22.159Z"
+      },
+      {
+        "status": "accepted",
+        "time": "2026-04-08T22:19:33.692Z"
+      },
+      {
+        "status": "ready",
+        "time": "2026-04-08T22:19:46.113Z"
+      },
+      {
+        "status": "rider-assigned",
+        "time": "2026-04-08T22:21:13.893Z"
+      },
+      {
+        "status": "picked-up",
+        "time": "2026-04-08T22:21:24.528Z"
+      },
+      {
+        "status": "delivered",
+        "time": "2026-04-08T22:21:27.675Z"
+      }
+    ],
+    "createdAt": "2026-04-08T22:19:22.159Z",
+    "riderId": "3e91b1e5-3a00-4c9b-8ef7-f3445512d019",
+    "riderName": "yash",
+    "riderPhone": "1234512345",
+    "riderVehicle": "Scooter"
+  },
+  {
+    "id": "a78c76a7-ea8d-4d9c-98a4-d05accd4d657",
+    "orderId": 95413,
+    "customerId": "76172f56-9d6b-4b35-b1ee-31485536cf8a",
+    "customerName": "kohli",
+    "customerPhone": "6789012345",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+    "stallName": "kabab",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "Masala Chai",
+        "price": 15,
+        "qty": 1,
+        "stallId": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+        "isVeg": true
+      }
+    ],
+    "subtotal": 15,
+    "deliveryFee": 25,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 45,
+    "paymentMethod": "upi",
+    "paymentId": "demo_pay_1775690201386",
+    "couponCode": null,
+    "status": "placed",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-08T23:16:41.388Z"
+      }
+    ],
+    "createdAt": "2026-04-08T23:16:41.388Z"
+  },
+  {
+    "id": "441fe64d-13b6-44cd-920c-8a1caea1f980",
+    "orderId": 84278,
+    "customerId": "76172f56-9d6b-4b35-b1ee-31485536cf8a",
+    "customerName": "kohli",
+    "customerPhone": "6789012345",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+    "stallName": "kabab",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "Masala Chai",
+        "price": 15,
+        "qty": 30,
+        "stallId": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+        "isVeg": true
+      }
+    ],
+    "subtotal": 450,
+    "deliveryFee": 0,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 455,
+    "paymentMethod": "upi",
+    "paymentId": "demo_pay_1775690401973",
+    "couponCode": null,
+    "status": "placed",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-08T23:20:01.976Z"
+      }
+    ],
+    "createdAt": "2026-04-08T23:20:01.976Z"
+  },
+  {
+    "id": "290b5073-9bad-4e87-ab1e-cc2b3a967b1b",
+    "orderId": 33450,
+    "customerId": "76172f56-9d6b-4b35-b1ee-31485536cf8a",
+    "customerName": "kohli",
+    "customerPhone": "6789012345",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "stallName": "kfc",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "Masala Chai",
+        "price": 15,
+        "qty": 19,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": true
+      }
+    ],
+    "subtotal": 285,
+    "deliveryFee": 0,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 290,
+    "paymentMethod": "upi",
+    "paymentId": "demo_pay_1775690428286",
+    "couponCode": null,
+    "status": "delivered",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-08T23:20:28.289Z"
+      },
+      {
+        "status": "accepted",
+        "time": "2026-04-08T23:20:34.916Z"
+      },
+      {
+        "status": "ready",
+        "time": "2026-04-08T23:20:42.608Z"
+      },
+      {
+        "status": "rider-assigned",
+        "time": "2026-04-08T23:21:18.878Z"
+      },
+      {
+        "status": "picked-up",
+        "time": "2026-04-08T23:21:25.667Z"
+      },
+      {
+        "status": "delivered",
+        "time": "2026-04-08T23:21:27.681Z"
+      }
+    ],
+    "createdAt": "2026-04-08T23:20:28.289Z",
+    "riderId": "3e91b1e5-3a00-4c9b-8ef7-f3445512d019",
+    "riderName": "yash",
+    "riderPhone": "1234512345",
+    "riderVehicle": "Scooter"
+  },
+  {
+    "id": "8793dae2-612a-419c-8cd7-1705afb0e295",
+    "orderId": 78228,
+    "customerId": "76172f56-9d6b-4b35-b1ee-31485536cf8a",
+    "customerName": "kohli",
+    "customerPhone": "6789012345",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "stallName": "kfc",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "kabab",
+        "price": 120,
+        "qty": 1,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": false
+      }
+    ],
+    "subtotal": 120,
+    "deliveryFee": 25,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 150,
+    "paymentMethod": "cod",
+    "paymentId": null,
+    "couponCode": null,
+    "status": "delivered",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-08T23:24:26.355Z"
+      },
+      {
+        "status": "accepted",
+        "time": "2026-04-08T23:24:34.352Z"
+      },
+      {
+        "status": "ready",
+        "time": "2026-04-08T23:24:43.563Z"
+      },
+      {
+        "status": "rider-assigned",
+        "time": "2026-04-08T23:26:10.072Z"
+      },
+      {
+        "status": "picked-up",
+        "time": "2026-04-08T23:26:13.229Z"
+      },
+      {
+        "status": "delivered",
+        "time": "2026-04-08T23:26:22.829Z"
+      }
+    ],
+    "createdAt": "2026-04-08T23:24:26.355Z",
+    "riderId": "802a9a50-ca0c-4ee1-8f34-c052547e5a1a",
+    "riderName": "abd",
+    "riderPhone": "6789067890",
+    "riderVehicle": "Bike"
+  },
+  {
+    "id": "bdd7a413-f41c-4dee-b22d-9ff8efbc18d1",
+    "orderId": 37967,
+    "customerId": "2b6f9516-352b-434e-acb4-590144126946",
+    "customerName": "Thouheed",
+    "customerPhone": "0987654321",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "stallName": "kfc",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "kabab",
+        "price": 120,
+        "qty": 8,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": false
+      }
+    ],
+    "subtotal": 960,
+    "deliveryFee": 0,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 965,
+    "paymentMethod": "cod",
+    "paymentId": null,
+    "couponCode": null,
+    "status": "placed",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-08T23:55:48.970Z"
+      }
+    ],
+    "createdAt": "2026-04-08T23:55:48.970Z"
+  },
+  {
+    "id": "e50202cb-55bc-44ca-baa5-276e100f2b66",
+    "orderId": 45567,
+    "customerId": "2b6f9516-352b-434e-acb4-590144126946",
+    "customerName": "Thouheed",
+    "customerPhone": "0987654321",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "stallName": "kfc",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "kabab",
+        "price": 120,
+        "qty": 9,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": false
+      }
+    ],
+    "subtotal": 1080,
+    "deliveryFee": 0,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 1085,
+    "paymentMethod": "upi",
+    "paymentId": "pay_SbBlumBKuCNe6g",
+    "couponCode": null,
+    "status": "placed",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-09T00:01:25.992Z"
+      }
+    ],
+    "createdAt": "2026-04-09T00:01:25.992Z"
+  },
+  {
+    "id": "8c0c7c27-f5bc-41ae-8b1d-cfce8b9ad8e6",
+    "orderId": 24417,
+    "customerId": "2b6f9516-352b-434e-acb4-590144126946",
+    "customerName": "Thouheed",
+    "customerPhone": "0987654321",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "stallName": "kfc",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "kabab",
+        "price": 120,
+        "qty": 11,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": false
+      }
+    ],
+    "subtotal": 1320,
+    "deliveryFee": 0,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 1325,
+    "paymentMethod": "upi",
+    "paymentId": "pay_SbCCKlMHNFQanK",
+    "couponCode": null,
+    "status": "placed",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-09T00:26:22.527Z"
+      }
+    ],
+    "createdAt": "2026-04-09T00:26:22.527Z"
+  },
+  {
+    "id": "9e193801-0701-459f-bbdd-2172a6eda421",
+    "orderId": 75319,
+    "customerId": "2b6f9516-352b-434e-acb4-590144126946",
+    "customerName": "Thouheed",
+    "customerPhone": "0987654321",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "34081071-98be-4994-bcc4-df898db7daaa",
+    "stallName": "bihari ke bade momo",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "kjwdguw",
+        "price": 456,
+        "qty": 6,
+        "stallId": "34081071-98be-4994-bcc4-df898db7daaa",
+        "isVeg": true
+      }
+    ],
+    "subtotal": 2736,
+    "deliveryFee": 0,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 2741,
+    "paymentMethod": "upi",
+    "paymentId": "pay_SbChvZc9fwsT0e",
+    "couponCode": null,
+    "status": "delivered",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-09T00:56:18.726Z"
+      },
+      {
+        "status": "accepted",
+        "time": "2026-04-09T01:11:38.447Z"
+      },
+      {
+        "status": "ready",
+        "time": "2026-04-09T01:11:46.731Z"
+      },
+      {
+        "status": "rider-assigned",
+        "time": "2026-04-09T01:12:13.603Z"
+      },
+      {
+        "status": "picked-up",
+        "time": "2026-04-09T01:12:39.279Z"
+      },
+      {
+        "status": "delivered",
+        "time": "2026-04-09T01:12:43.035Z"
+      }
+    ],
+    "createdAt": "2026-04-09T00:56:18.726Z",
+    "riderId": "b19deffe-b295-4806-8cb7-4c3812d9c8bb",
+    "riderName": "pant",
+    "riderPhone": "1357924680",
+    "riderVehicle": "Scooter"
+  },
+  {
+    "id": "86b89ad9-7486-490b-9027-a2e33ce3ead7",
+    "orderId": 69374,
+    "customerId": "0b7dec67-43d5-4ffc-91bb-a89948f2042a",
+    "customerName": "salman",
+    "customerPhone": "1100998876",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "34081071-98be-4994-bcc4-df898db7daaa",
+    "stallName": "bihari ke bade momo",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "kjwdguw",
+        "price": 456,
+        "qty": 5,
+        "stallId": "34081071-98be-4994-bcc4-df898db7daaa",
+        "isVeg": true
+      }
+    ],
+    "subtotal": 2280,
+    "deliveryFee": 0,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 2285,
+    "paymentMethod": "cod",
+    "paymentId": null,
+    "couponCode": null,
+    "status": "delivered",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-09T01:11:11.340Z"
+      },
+      {
+        "status": "accepted",
+        "time": "2026-04-09T01:11:37.190Z"
+      },
+      {
+        "status": "ready",
+        "time": "2026-04-09T01:11:45.424Z"
+      },
+      {
+        "status": "rider-assigned",
+        "time": "2026-04-09T02:52:09.920Z"
+      },
+      {
+        "status": "picked-up",
+        "time": "2026-04-09T02:52:13.935Z"
+      },
+      {
+        "status": "delivered",
+        "time": "2026-04-09T02:52:16.398Z"
+      }
+    ],
+    "createdAt": "2026-04-09T01:11:11.340Z",
+    "riderId": "b19deffe-b295-4806-8cb7-4c3812d9c8bb",
+    "riderName": "pant",
+    "riderPhone": "1357924680",
+    "riderVehicle": "Scooter"
+  },
+  {
+    "id": "ca0f1e21-b1fb-48c0-a8f3-06bea1b319ae",
+    "orderId": 84376,
+    "customerId": "afea6195-a369-4f46-8a1e-c585a2ee4e3f",
+    "customerName": "kala",
+    "customerPhone": "1234567891",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "stallName": "kfc",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "Masala Chai",
+        "price": 15,
+        "qty": 1,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": true
+      },
+      {
+        "item": "Samosa",
+        "price": 25,
+        "qty": 2,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": true
+      },
+      {
+        "item": "Chicken Sandwich",
+        "price": 80,
+        "qty": 1,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": false
+      }
+    ],
+    "subtotal": 145,
+    "deliveryFee": 25,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 175,
+    "paymentMethod": "upi",
+    "paymentId": "pay_SbEbPbXQiz3PTY",
+    "couponCode": null,
+    "status": "placed",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-09T02:47:31.489Z"
+      }
+    ],
+    "createdAt": "2026-04-09T02:47:31.489Z"
+  },
+  {
+    "id": "a5682c84-4ad1-4b2d-8d97-9b27394a3bf2",
+    "orderId": 27092,
+    "customerId": "afea6195-a369-4f46-8a1e-c585a2ee4e3f",
+    "customerName": "kala",
+    "customerPhone": "1234567891",
+    "customerLocation": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "stallName": "kfc",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "Masala Chai",
+        "price": 15,
+        "qty": 1,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": true
+      },
+      {
+        "item": "Samosa",
+        "price": 25,
+        "qty": 1,
+        "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+        "isVeg": true
+      }
+    ],
+    "subtotal": 40,
+    "deliveryFee": 25,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 70,
+    "paymentMethod": "upi",
+    "paymentId": "pay_SbF60KN5ouG6X5",
+    "couponCode": null,
+    "status": "placed",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-09T03:16:30.665Z"
+      }
+    ],
+    "createdAt": "2026-04-09T03:16:30.665Z"
+  },
+  {
+    "id": "35325a28-af09-43e5-af5c-e9448927093c",
+    "orderId": 15858,
+    "customerId": "afea6195-a369-4f46-8a1e-c585a2ee4e3f",
+    "customerName": "kala",
+    "customerPhone": "1234567891",
+    "customerLocation": {
+      "lat": 12.901282227242293,
+      "lng": 77.65151226528565,
+      "address": "12.9013, 77.6515"
+    },
+    "stallId": "d9f851f6-7821-4940-99bb-a77f61b816f1",
+    "stallName": "tea center",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "Hand Tossed Salad (Large)",
+        "price": 12,
+        "qty": 1,
+        "stallId": "d9f851f6-7821-4940-99bb-a77f61b816f1",
+        "isVeg": true
+      },
+      {
+        "item": "Caesar Salad",
+        "price": 8,
+        "qty": 7,
+        "stallId": "d9f851f6-7821-4940-99bb-a77f61b816f1",
+        "isVeg": true
+      }
+    ],
+    "subtotal": 68,
+    "deliveryFee": 25,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 98,
+    "paymentMethod": "cod",
+    "paymentId": null,
+    "couponCode": null,
+    "status": "delivered",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-09T03:45:54.544Z"
+      },
+      {
+        "status": "accepted",
+        "time": "2026-04-09T03:46:26.471Z"
+      },
+      {
+        "status": "ready",
+        "time": "2026-04-09T03:46:31.045Z"
+      },
+      {
+        "status": "rider-assigned",
+        "time": "2026-04-09T03:47:02.983Z"
+      },
+      {
+        "status": "picked-up",
+        "time": "2026-04-09T03:47:06.630Z"
+      },
+      {
+        "status": "delivered",
+        "time": "2026-04-09T03:47:12.621Z"
+      }
+    ],
+    "createdAt": "2026-04-09T03:45:54.547Z",
+    "riderId": "b19deffe-b295-4806-8cb7-4c3812d9c8bb",
+    "riderName": "pant",
+    "riderPhone": "1357924680",
+    "riderVehicle": "Scooter"
+  },
+  {
+    "id": "b690a22f-bb4e-4350-bb29-848e77411d9c",
+    "orderId": 24953,
+    "customerId": "afea6195-a369-4f46-8a1e-c585a2ee4e3f",
+    "customerName": "kala",
+    "customerPhone": "1234567891",
+    "customerLocation": {
+      "lat": 12.901196197320676,
+      "lng": 77.65152724766557,
+      "address": "12.9012, 77.6515"
+    },
+    "stallId": "d9f851f6-7821-4940-99bb-a77f61b816f1",
+    "stallName": "tea center",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "Hand Tossed Salad (Large)",
+        "price": 12,
+        "qty": 1,
+        "stallId": "d9f851f6-7821-4940-99bb-a77f61b816f1",
+        "isVeg": true
+      },
+      {
+        "item": "Roast Beef with Mushroom Sauce",
+        "price": 17,
+        "qty": 1,
+        "stallId": "d9f851f6-7821-4940-99bb-a77f61b816f1",
+        "isVeg": false
+      },
+      {
+        "item": "Hand Tossed Salad (Small)",
+        "price": 7,
+        "qty": 1,
+        "stallId": "d9f851f6-7821-4940-99bb-a77f61b816f1",
+        "isVeg": true
+      },
+      {
+        "item": "Loaded Baked Potato",
+        "price": 12,
+        "qty": 1,
+        "stallId": "d9f851f6-7821-4940-99bb-a77f61b816f1",
+        "isVeg": true
+      }
+    ],
+    "subtotal": 48,
+    "deliveryFee": 25,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 78,
+    "paymentMethod": "cod",
+    "paymentId": null,
+    "couponCode": null,
+    "status": "delivered",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-04-09T04:26:48.485Z"
+      },
+      {
+        "status": "accepted",
+        "time": "2026-04-09T04:26:57.062Z"
+      },
+      {
+        "status": "ready",
+        "time": "2026-04-09T04:27:15.761Z"
+      },
+      {
+        "status": "rider-assigned",
+        "time": "2026-04-09T04:27:20.975Z"
+      },
+      {
+        "status": "picked-up",
+        "time": "2026-04-09T04:27:52.836Z"
+      },
+      {
+        "status": "delivered",
+        "time": "2026-04-09T04:27:59.020Z"
+      }
+    ],
+    "createdAt": "2026-04-09T04:26:48.485Z",
+    "riderId": "b19deffe-b295-4806-8cb7-4c3812d9c8bb",
+    "riderName": "pant",
+    "riderPhone": "1357924680",
+    "riderVehicle": "Scooter"
+  },
+  {
+    "id": "ad988546-c9aa-43a5-b4b2-bbcc00b73aa7",
+    "orderId": 49301,
+    "customerId": "6bb466f8-e7c1-47b4-988d-66515319b0f3",
+    "customerName": "Mehwish Patel",
+    "customerPhone": "9113900458",
+    "customerLocation": null,
+    "stallId": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+    "stallName": "kabab",
+    "vendorLocation": "hsr",
+    "items": [
+      {
+        "item": "Chicken Sandwich",
+        "price": 80,
+        "qty": 1,
+        "stallId": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+        "isVeg": false
+      }
+    ],
+    "subtotal": 80,
+    "deliveryFee": 25,
+    "platformFee": 5,
+    "discount": 0,
+    "total": 110,
+    "paymentMethod": "cod",
+    "paymentId": null,
+    "couponCode": null,
+    "status": "placed",
+    "timeline": [
+      {
+        "status": "placed",
+        "time": "2026-07-10T15:21:58.262Z"
+      }
+    ],
+    "createdAt": "2026-07-10T15:21:58.262Z"
+  }
+]

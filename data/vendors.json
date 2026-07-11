@@ -1,0 +1,42 @@
+[
+  {
+    "id": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+    "name": "abcd",
+    "phone": "1234567890",
+    "password": "$2a$10$8g.DFcD3EijikgXeGOGM9.Skl/7GDFGnpCCaamRZSQbCFyovphc2.",
+    "stallId": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+    "createdAt": "2026-04-08T21:44:50.004Z"
+  },
+  {
+    "id": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "name": "thala",
+    "phone": "2345678900",
+    "password": "$2a$10$gjRQ4Gan9Lr0WK..kNrZlepiCv9fmSaeV9eONqMIYv4/N5ohXsoGW",
+    "stallId": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "createdAt": "2026-04-08T22:15:20.197Z"
+  },
+  {
+    "id": "f22a93eb-8fd7-46f9-a840-ec626ffbebf6",
+    "name": "thala",
+    "phone": "0987654321",
+    "password": "$2a$10$OPxZzZOfEfySURhX0CsX/uHTtmAKj5dUULXJVKJb0X1bXbJYdAiHu",
+    "stallId": "f22a93eb-8fd7-46f9-a840-ec626ffbebf6",
+    "createdAt": "2026-04-09T00:27:20.138Z"
+  },
+  {
+    "id": "34081071-98be-4994-bcc4-df898db7daaa",
+    "name": "thala",
+    "phone": "6789067890",
+    "password": "$2a$10$QYUhiQwoU85wWjbENXOCqeXzMhV9wZdh5nGgu4QgUnQsM1bW4jyMq",
+    "stallId": "34081071-98be-4994-bcc4-df898db7daaa",
+    "createdAt": "2026-04-09T00:54:48.637Z"
+  },
+  {
+    "id": "d9f851f6-7821-4940-99bb-a77f61b816f1",
+    "name": "kala",
+    "phone": "1234567892",
+    "password": "$2a$10$GK/AOS3B2fmpMzpqKh/1te1EF/3rI9whHrpL01EIy7ZF6M6Btdq..",
+    "stallId": "d9f851f6-7821-4940-99bb-a77f61b816f1",
+    "createdAt": "2026-04-09T02:49:18.064Z"
+  }
+]

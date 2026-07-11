@@ -1,0 +1,241 @@
+[
+  {
+    "id": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+    "vendorName": "abcd",
+    "name": "kabab",
+    "category": "Street Food",
+    "location": "hsr",
+    "menu": [
+      {
+        "id": "c590cd9a-2dd1-472d-99b9-8851b6b1e8fd",
+        "item": "Masala Chai",
+        "price": 15,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "4dc9886a-0aeb-4150-81f7-e29ad01c90b1",
+        "item": "Samosa",
+        "price": 25,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "680acfd1-94d9-4297-90d3-e5136ee7b3fd",
+        "item": "Chicken Sandwich",
+        "price": 80,
+        "qty": null,
+        "isVeg": false,
+        "available": true
+      }
+    ],
+    "earnings": 0,
+    "totalOrders": 0,
+    "todayEarnings": 0,
+    "todayOrders": 0,
+    "rating": "4.5",
+    "status": "Online",
+    "createdAt": "2026-04-08T21:44:50.004Z"
+  },
+  {
+    "id": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "vendorName": "thala",
+    "name": "kfc",
+    "category": "Street Food",
+    "location": "hsr",
+    "menu": [
+      {
+        "id": "198866b9-49d5-45f0-8db7-a96039f2325d",
+        "item": "Masala Chai",
+        "price": 15,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "844d7377-ff74-4a41-b857-1d40d5a3164d",
+        "item": "Samosa",
+        "price": 25,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "a57dea68-d326-42a2-906a-b89b418a313d",
+        "item": "Chicken Sandwich",
+        "price": 80,
+        "qty": null,
+        "isVeg": false,
+        "available": true
+      },
+      {
+        "id": "2ff3e1c0-6da3-4498-8ce3-88a9a0ada047",
+        "item": "kabab",
+        "price": 120,
+        "qty": 6,
+        "isVeg": false,
+        "available": true
+      }
+    ],
+    "earnings": 685,
+    "totalOrders": 3,
+    "todayEarnings": 685,
+    "todayOrders": 3,
+    "rating": "4.5",
+    "status": "Online",
+    "createdAt": "2026-04-08T22:15:20.197Z"
+  },
+  {
+    "id": "f22a93eb-8fd7-46f9-a840-ec626ffbebf6",
+    "vendorName": "thala",
+    "name": "kfc",
+    "category": "Street Food",
+    "location": "hsr",
+    "menu": [],
+    "earnings": 0,
+    "totalOrders": 0,
+    "todayEarnings": 0,
+    "todayOrders": 0,
+    "rating": "4.5",
+    "status": "Online",
+    "createdAt": "2026-04-09T00:27:20.138Z"
+  },
+  {
+    "id": "34081071-98be-4994-bcc4-df898db7daaa",
+    "vendorName": "thala",
+    "name": "bihari ke bade momo",
+    "category": "Street Food",
+    "location": "hsr",
+    "menu": [
+      {
+        "id": "a0d76463-24f7-4ad6-a921-8ff5a01c72ff",
+        "item": "kjwdguw",
+        "price": 456,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      }
+    ],
+    "earnings": 5026,
+    "totalOrders": 2,
+    "todayEarnings": 5026,
+    "todayOrders": 2,
+    "rating": "4.5",
+    "status": "Online",
+    "createdAt": "2026-04-09T00:54:48.637Z"
+  },
+  {
+    "id": "d9f851f6-7821-4940-99bb-a77f61b816f1",
+    "vendorName": "kala",
+    "name": "tea center",
+    "category": "Street Food",
+    "location": "hsr",
+    "menu": [
+      {
+        "id": "5d36958b-04e9-4295-9eed-f3278720cc68",
+        "item": "Hand Tossed Salad (Large)",
+        "price": 12,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "20fafbb6-dbac-49c6-b0c5-acb43d785e19",
+        "item": "Hand Tossed Salad (Small)",
+        "price": 7,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "62e558d8-c40b-497a-8eec-0aa449cb50ed",
+        "item": "Roast Beef with Mushroom Sauce",
+        "price": 17,
+        "qty": null,
+        "isVeg": false,
+        "available": true
+      },
+      {
+        "id": "ae5da72f-fc0c-4522-9245-0b4a570d31d4",
+        "item": "Caesar Salad",
+        "price": 8,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "ad52e505-7f8d-4176-b30a-48ce625cb140",
+        "item": "Loaded Baked Potato",
+        "price": 12,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "fb45efee-9661-4e48-9da7-c46988f6a901",
+        "item": "Roasted Vegetables",
+        "price": 15,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "071d760a-4ac0-4c4c-b135-65895edd2811",
+        "item": "Peach & Blackberry Cobble",
+        "price": 5,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "83411b8a-292e-4d6f-a9cd-17b5970189fb",
+        "item": "Strawberry Cake",
+        "price": 7,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "84e72e83-d7b7-4aa5-85a0-34855dddd1e9",
+        "item": "Tea",
+        "price": 2,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "072b8794-b59b-4249-af90-b10e62124721",
+        "item": "Coffee",
+        "price": 2,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "46b80682-14b6-4245-bae7-b06de65a1398",
+        "item": "Cappuccino",
+        "price": 2,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "e861d805-cd2a-49fe-8043-8cfd29eb5653",
+        "item": "Fresh Juice",
+        "price": 2,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      }
+    ],
+    "earnings": 176,
+    "totalOrders": 2,
+    "todayEarnings": 176,
+    "todayOrders": 2,
+    "rating": "4.5",
+    "status": "Online",
+    "createdAt": "2026-04-09T02:49:18.064Z"
+  }
+]

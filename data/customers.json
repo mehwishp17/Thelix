@@ -1,0 +1,70 @@
+[
+  {
+    "id": "69ce1620-f025-477e-b342-7a12809d331c",
+    "name": "Salman",
+    "phone": "1234567890",
+    "password": "$2a$10$tPMWajv6d55aSsNERQ50DuTy9G//xLI0d2k3tVio290vDA4XWZ7y6",
+    "location": {
+      "lat": 12.90126338502596,
+      "lng": 77.6515174518319,
+      "address": "12.9013, 77.6515"
+    },
+    "createdAt": "2026-04-08T21:21:27.089Z"
+  },
+  {
+    "id": "2b6f9516-352b-434e-acb4-590144126946",
+    "name": "Thouheed",
+    "phone": "0987654321",
+    "password": "$2a$10$PeZ2UzPeVlTvV9ZG5C17ROWWNUDz/r4MiiYzo1UhabF7Hm6DqZD3O",
+    "location": {
+      "lat": 12.901097677448332,
+      "lng": 77.65152474778435,
+      "address": "12.9011, 77.6515"
+    },
+    "createdAt": "2026-04-08T21:57:10.882Z"
+  },
+  {
+    "id": "76172f56-9d6b-4b35-b1ee-31485536cf8a",
+    "name": "kohli",
+    "phone": "6789012345",
+    "password": "$2a$10$A5dykv67Nm56y1qYf1Y71OnX8WY/zSX8jcJPabkAhjVz.MjOUKNzi",
+    "location": null,
+    "createdAt": "2026-04-08T22:18:35.090Z"
+  },
+  {
+    "id": "0182dcf4-1fac-4ffa-96ff-a72580beaa60",
+    "name": "kohli",
+    "phone": "1234512345",
+    "password": "$2a$10$ChYvW12AQOlNpJe7HhyTiOy4E47aHU1Uju6d8lfiQAROuCf1zHuYu",
+    "location": null,
+    "createdAt": "2026-04-09T00:28:18.467Z"
+  },
+  {
+    "id": "0b7dec67-43d5-4ffc-91bb-a89948f2042a",
+    "name": "salman",
+    "phone": "1100998876",
+    "password": "$2a$10$w40g5WKgqfrzKcg8XzwM7Ogdswu1ChRSiI62dn54xT44m3qnM9xcm",
+    "location": null,
+    "createdAt": "2026-04-09T01:10:57.841Z"
+  },
+  {
+    "id": "afea6195-a369-4f46-8a1e-c585a2ee4e3f",
+    "name": "kala",
+    "phone": "1234567891",
+    "password": "$2a$10$jRMz85cMlSEuEQ2DUVtoW.FjXgFIDYg3VRKuK.hfhOKalrGRDcIL2",
+    "location": {
+      "lat": 12.901196197320676,
+      "lng": 77.65152724766557,
+      "address": "12.9012, 77.6515"
+    },
+    "createdAt": "2026-04-09T02:45:49.926Z"
+  },
+  {
+    "id": "6bb466f8-e7c1-47b4-988d-66515319b0f3",
+    "name": "Mehwish Patel",
+    "phone": "9113900458",
+    "password": "$2a$10$gjrMJLkoJqYSiTLE7svfJuVQYvvb7jrhPXFNK31KFPAjSBjZ0XoJa",
+    "location": null,
+    "createdAt": "2026-07-10T15:20:33.347Z"
+  }
+]
